@@ -75,6 +75,17 @@ Contains product details such as:
 
 ---
 
+##  Dashboard Preview
+
+### Excel Dashboard
+![Excel Dashboard](excel_dashboard.png)
+
+### Power BI Dashboard - Page 1
+![Power BI Dashboard Page 1](powerbi_page1.png)
+
+### Power BI Dashboard - Page 2
+![Power BI Dashboard Page 2](powerbi_page2.png)
+
 ## SQL Concepts Used
 
 This project includes 100 SQL queries covering:
